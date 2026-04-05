@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Deepika Acharya — Computer Science Student passionate about Data Science, Software Development and Technology. Explore my journey, projects, and skills." />
+  <meta name="keywords" content="Deepika Acharya, portfolio, computer science, software development, data science, Westminster College" />
+  <meta name="author" content="Deepika Acharya" />
+  <title>Deepika Acharya | CS Student & Tech Enthusiast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">Deepika.</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" id="nav-home">Home</a></li>
+      <li><a href="#about" id="nav-about">About</a></li>
+      <li><a href="#projects" id="nav-projects">Projects</a></li>
+      <li><a href="#skills" id="nav-skills">Skills</a></li>
+      <li><a href="#education" id="nav-education">Education</a></li>
+      <li><a href="#contact" id="nav-contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" role="button" aria-label="Toggle navigation" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home">
+    <div class="hero-wrapper">
+      <div class="hero-content reveal" style="transition-delay: 0.1s;">
+        <p class="hero-greeting">Hello, World 👋</p>
+        <h1 class="hero-name">
+          I'm
+          <span class="name-highlight">Deepika Acharya</span>
+        </h1>
+        <p class="hero-tagline">
+          <span>CS Student</span>
+          <span class="tagline-dot"></span>
+          <span>Data Science Enthusiast</span>
+          <span class="tagline-dot"></span>
+          <span>Problem Solver</span>
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary" id="hero-view-projects">
+            <span>✦</span> View Projects
+          </a>
+          <a href="#contact" class="btn-secondary" id="hero-contact">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-area reveal" style="transition-delay: 0.3s;">
+        <div class="image-frame">
+          <img
+            src="profile.jpg"
+            alt="Portrait of Deepika Acharya"
+            class="profile-photo"
+            id="profile-photo"
+            onerror="this.src='https://via.placeholder.com/380x480/1a3a28/6ee9a0?text=Deepika+Acharya'"
+          />
+        </div>
+        <div class="image-badge">
+          <div class="badge-icon">💻</div>
+          <div>
+            <div class="badge-text">CS Student</div>
+            <div class="badge-sub">Westminster College</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <p class="section-label reveal">Who I Am</p>
+    <h2 class="section-title reveal">About <span>Me</span></h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="intro-heading">Hello, this is Deepika</p>
+        <p>
+          I'm a passionate Computer Science student who genuinely loves exploring the world of technology. My curiosity drives me to constantly learn, experiment, and grow as I dive deeper into my major.
+        </p>
+        <p>
+          I enjoy coding and solving real-world problems through creative and logical thinking. Whether it's building projects, exploring new programming languages, or understanding complex concepts, I'm always eager to learn more and push my boundaries.
+        </p>
+        <p>
+          This website is a glimpse into my journey, skills, and the exciting path I'm building in tech.
+        </p>
+      </div>
+
+      <div class="interests-area reveal" style="transition-delay: 0.15s;">
+        <h3>✦ My Interests</h3>
+        <p>
+          My primary interests lie in <strong style="color: var(--green-accent);">data science</strong> and <strong style="color: var(--pink-accent);">software development</strong> — two fields that I find deeply rewarding due to their ability to transform raw ideas into impactful, real-world solutions.
+        </p>
+        <p>
+          Beyond academic pursuits, I am deeply passionate about programming as a craft and creative endeavor in itself. I dedicate personal time to exploring various programming challenges, contributing to side projects, and continuously refining my problem-solving skills — driven by the genuine joy and intellectual stimulation that coding provides. I believe that the best engineers are those who code not only out of necessity, but out of a heartfelt love for the process itself.
+        </p>
+        <p>
+          I am also an avid reader with a wide range of literary interests. Reading not only sharpens my analytical thinking and broadens my perspective, but it also nurtures a growth mindset — a quality I consider essential for any evolving technologist. From technical literature to storytelling, books remain a cornerstone of my intellectual and personal development.
+        </p>
+        <div class="interest-tags">
+          <span class="interest-tag green">📊 Data Science</span>
+          <span class="interest-tag pink">⚙️ Software Dev</span>
+          <span class="interest-tag green">💻 Coding</span>
+          <span class="interest-tag pink">📚 Reading</span>
+          <span class="interest-tag green">🤖 Tech Exploration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <p class="section-label reveal">What I've Built</p>
+    <h2 class="section-title reveal">My <span>Projects</span></h2>
+
+    <div class="projects-grid">
+      <div class="project-card reveal" style="transition-delay: 0.1s;">
+        <div class="project-icon">🍕</div>
+        <h3>Pizza Store — GUI Application</h3>
+        <p class="project-type">Python · GUI Development</p>
+        <p>
+          A Python-based GUI application developed for a pizza store, providing a seamless interface for browsing menu items, viewing prices, and placing orders. The design focuses on usability and clear navigation to ensure an efficient customer experience.
+        </p>
+        <p style="margin-top: 1rem;">
+          The system dynamically handles pizza selections, pricing, and different sizes, integrating practical functionality with a clean and organized layout. This project demonstrates proficiency in Python programming, GUI development, and application design principles.
+        </p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">GUI</span>
+          <span class="project-tag">Tkinter</span>
+          <span class="project-tag">Application Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <p class="section-label reveal">What I Know</p>
+    <h2 class="section-title reveal">My <span>Skills</span></h2>
+
+    <div class="skills-grid">
+      <!-- Frontend -->
+      <div class="skill-category reveal" style="transition-delay: 0.05s;">
+        <div class="category-header">
+          <div class="category-icon green">🎨</div>
+          <h3>Frontend</h3>
+        </div>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>UI/UX Design</li>
+          <li>Responsive Design</li>
+          <li>SEO</li>
+        </ul>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-category reveal" style="transition-delay: 0.15s;">
+        <div class="category-header">
+          <div class="category-icon pink">⚙️</div>
+          <h3>Backend</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Python</li>
+          <li>Database Management</li>
+          <li>Java</li>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-category reveal" style="transition-delay: 0.25s;">
+        <div class="category-header">
+          <div class="category-icon purple">🛠️</div>
+          <h3>Tools</h3>
+        </div>
+        <ul class="skill-list">
+          <li>IoT</li>
+          <li>VS Code</li>
+          <li>Git &amp; GitHub</li>
+          <li>Figma / Canva</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section id="education">
+    <p class="section-label reveal">My Academic Path</p>
+    <h2 class="section-title reveal">My <span>Education</span></h2>
+
+    <div class="education-timeline">
+
+      <!-- Westminster College -->
+      <div class="edu-item reveal" style="transition-delay: 0.1s;">
+        <div class="edu-card">
+          <span class="edu-badge">🎓 Current</span>
+          <h3>The Westminster College</h3>
+          <p class="edu-date">BSc (Hons) Computer Science</p>
+          <p>
+            Currently pursuing a BSc (Hons) Computer Science at Westminster College, with a focus on Artificial Intelligence, Machine Learning, and data-driven technologies. The program emphasizes project-based learning, fostering practical skills in software development, data analysis, and application design.
+          </p>
+          <p style="margin-top: 1rem;">
+            Passionate about leveraging technology to create innovative solutions, with experience in Python, Java, HTML, CSS, and JavaScript, and a strong foundation in problem-solving and teamwork.
+          </p>
+        </div>
+      </div>
+
+      <!-- Uniglobe Secondary School -->
+      <div class="edu-item reveal" style="transition-delay: 0.2s;">
+        <div class="edu-card">
+          <span class="edu-badge">📖 2022 – 2024</span>
+          <h3>Uniglobe Secondary School</h3>
+          <p class="edu-date">Kamaladi &nbsp;|&nbsp; 2022 – 2024</p>
+          <p>
+            Completed +2 Science with Biology with a Mathematics background at Uniglobe Secondary School. This foundation provided a strong grounding in scientific reasoning, analytical thinking, and mathematical problem-solving — all of which have proven invaluable in the pursuit of a Computer Science degree. The combination of life sciences and mathematics cultivated a multidisciplinary mindset and the ability to approach complex problems from diverse perspectives.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" style="max-width: 100%;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <p class="section-label reveal">Let's Connect</p>
+      <h2 class="section-title reveal">Reach <span>Out</span></h2>
+
+      <div class="contact-container">
+        <!-- Left Info -->
+        <div class="contact-info reveal">
+          <h3>For collaborations, internships, projects, or inquiries about my work — <span>let's talk.</span></h3>
+          <p>
+            I'm always open to new opportunities, exciting collaborations, and meaningful conversations. Whether you have a project idea, a question, or just want to connect — my inbox is always open!
+          </p>
+
+          <div class="social-links">
+            <a href="mailto:deepikaacharya121@gmail.com" class="social-link" id="email-link">
+              <div class="social-icon" style="background: rgba(64,192,116,0.1); border: 1px solid rgba(64,192,116,0.2);">📧</div>
+              <div>
+                <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 2px;">Email</div>
+                <div>deepikaacharya121@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://github.com/deepika381" target="_blank" class="social-link" id="github-link">
+              <div class="social-icon" style="background: rgba(255,77,158,0.1); border: 1px solid rgba(255,77,158,0.2);">💻</div>
+              <div>
+                <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 2px;">GitHub</div>
+                <div>github.com/deepika381</div>
+              </div> 
+            </a>
+            <a href="https://linkedin.com/in/Deepika%20Acharya" target="_blank" class="social-link" id="linkedin-link">
+              <div class="social-icon" style="background: rgba(167,139,250,0.1); border: 1px solid rgba(167,139,250,0.2);">🔗</div>
+              <div>
+                <div style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 2px;">LinkedIn</div>
+                <div>linkedin.com/in/Deepika Acharya</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Form -->
+        <div class="contact-form-wrapper reveal" style="transition-delay: 0.2s;">
+          <h3>Send a Message</h3>
+          <form id="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Your message here..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submit-btn">
+              <span>✦</span> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Crafted with <span>♥</span> by <span>Deepika Acharya</span> &nbsp;·&nbsp; CS Student &amp; Tech Enthusiast</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
